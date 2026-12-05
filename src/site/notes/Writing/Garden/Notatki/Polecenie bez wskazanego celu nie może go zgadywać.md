@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"dg-path":"Notatki/Polecenie bez wskazanego celu nie może go zgadywać.md","permalink":"/notatki/polecenie-bez-wskazanego-celu-nie-moze-go-zgadywac/","noteIcon":"","created":"2026-11-27","updated":"2026-11-27","dg-note-properties":{"status":"kiełek","created":"2026-11-27","updated":"2026-11-27","zrodla":null,"medium":null}}
+{"dg-publish":true,"dg-path":"Notatki/Polecenie bez wskazanego celu nie może go zgadywać.md","permalink":"/notatki/polecenie-bez-wskazanego-celu-nie-moze-go-zgadywac/","noteIcon":"","created":"2026-11-27","updated":"2026-12-04","dg-note-properties":{"status":"kiełek","created":"2026-11-27","updated":"2026-12-04","zrodla":null,"medium":null}}
 ---
 
 
 
 Swoje sprawy prowadzę z zespołem agentów AI. Każdy ma swój obszar, dostaje zlecenia i na koniec melduje, co zrobił. Meldunek zamyka zlecenie. To proste, dopóki meldunek wie, które zlecenie zamyka.
 
-W listopadzie jeden z agentów wysłał meldunek w zwykłej sprawie, bez numeru zlecenia. Polecenie nie zgłosiło błędu. Zamknęło najnowsze otwarte zlecenie tego agenta, choć dotyczyło czegoś zupełnie innego i było otwarte celowo, bo czekało na moje potwierdzenie. Tego samego dnia zdarzyło się to drugi raz. [TODO: jak to wyszło na jaw (?)]
+W listopadzie jeden z agentów wysłał meldunek w zwykłej sprawie, bez numeru zlecenia. Polecenie nie zgłosiło błędu. Zamknęło najnowsze otwarte zlecenie tego agenta, choć dotyczyło czegoś zupełnie innego i było otwarte celowo, bo czekało na moje potwierdzenie. Tego samego dnia zdarzyło się to drugi raz.
 
 ## Wygoda, która zgaduje
 
