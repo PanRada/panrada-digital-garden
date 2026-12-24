@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"Notatki/Bezpiecznik, który przy awarii przepuszcza, nie jest bezpiecznikiem.md","permalink":"/notatki/bezpiecznik-ktory-przy-awarii-przepuszcza-nie-jest-bezpiecznikiem/","noteIcon":"","created":"2026-10-31","updated":"2026-10-31","dg-note-properties":{"status":"kiełek","created":"2026-10-31","updated":"2026-10-31","zrodla":["[[Development/Vault/Hooki i deny rules w Claude Code]]","[[Clippings/Hooki Claude Code nie działają 12 przyczyn i poprawek-artykuł]]"],"medium":null}}
+{"dg-publish":true,"dg-path":"Notatki/Bezpiecznik, który przy awarii przepuszcza, nie jest bezpiecznikiem.md","permalink":"/notatki/bezpiecznik-ktory-przy-awarii-przepuszcza-nie-jest-bezpiecznikiem/","noteIcon":"","created":"2026-10-31","updated":"2026-12-24","dg-note-properties":{"status":"kiełek","created":"2026-10-31","updated":"2026-12-24","zrodla":["[[Development/Vault/Hooki i deny rules w Claude Code]]","[[Clippings/Hooki Claude Code nie działają 12 przyczyn i poprawek-artykuł]]"],"medium":null}}
 ---
 
-W Claude Code skrypt, który pilnuje akcji agenta, może zakończyć się błędem na dwa sposoby. Kod wyjścia 2 blokuje akcję. Kod 1 to zwykły błąd i akcja idzie dalej. Strażnik, który się wysypie, otwiera więc drzwi.
+W Claude Code skrypt, który pilnuje akcji agenta, może zakończyć się błędem na dwa sposoby. Kod wyjścia 2 blokuje akcję. Kod 1 to zwykły błąd i akcja idzie dalej. Strażnik, który się wysypie, otwiera więc drzwi. Od wersji 2.1.295 można to odwrócić w konfiguracji hooka ustawieniem `onFailure: "block"`; bez niego awaria nadal przepuszcza.
 
 Miałem to przed oczami w październiku, kiedy dopisywałem bezpiecznik na destrukcyjne operacje na bazach danych. W trybie automatycznym takie wywołanie nie zatrzymałoby się na prośbie o zgodę.
 
