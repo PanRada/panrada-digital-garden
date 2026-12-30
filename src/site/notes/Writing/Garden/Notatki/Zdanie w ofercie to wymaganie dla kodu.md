@@ -12,7 +12,7 @@ Rozjazd między ofertą a kodem da się zamknąć na dwa sposoby. Można zmieni�
 
 Wybrałem kod. Zmiana była mała: surowe dane znikają w chwili, gdy program kończy z nimi pracę, przy każdym wyniku. Sukces, odrzucenie, błąd, przerwanie. Poprawka weszła tego samego popołudnia i przeszła dwie próby na zbudowanym programie.
 
-Najciekawsze jest to, gdzie siedziała luka. Szczęśliwa ścieżka była w porządku. Dane zostawały na ścieżkach, o których nikt nie myśli, pisząc ofertę: odrzucenie, błąd, przerwanie.
+Najciekawsze jest to, gdzie siedziała luka. Dane zostawały za długo nie tylko po udanym przebiegu, ale też na ścieżkach, o których nikt nie myśli, pisząc ofertę: odrzucenie, błąd, przerwanie.
 
 ## Trzy zasady
 
